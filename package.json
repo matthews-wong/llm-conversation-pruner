@@ -1,0 +1,14 @@
+{
+  "name": "llm-conversation-pruner",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Trim multi-turn conversation histories to fit within a token budget",
+  "main": "src/conversation_pruner.js",
+  "scripts": {
+    "test": "node --test",
+    "eval": "node src/eval.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
